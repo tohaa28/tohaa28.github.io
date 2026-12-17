@@ -1,0 +1,3 @@
+# Do not generate a replacement homepage from the repository README.
+exclude:
+  - README.md
